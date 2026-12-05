@@ -1,305 +1,252 @@
 
 <!--
 NEXCODE
-Tu código. Tu entorno.
+Your code. Your environment.
 -->
 
 <h1 align="center">
   <br>
-  <b>⚡ NEXCODE</b>
+  <b>NEXCODE</b>
   <br>
 </h1>
 
-<h3 align="center">Tu código. Tu entorno.</h3>
+<h3 align="center">Your code. Your environment.</h3>
 
 <h4 align="center">
-  Un entorno de desarrollo integrado (IDE) profesional,
-  diseñado especialmente para dispositivos Android.
+  A professional Integrated Development Environment (IDE),
+  designed specifically for Android devices.
   <br>
-  Desarrollado con Kotlin y Jetpack Compose.
+  Built with Kotlin and Jetpack Compose.
 </h4>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Plataforma-Android-1689E8?logo=android&logoColor=white" alt="Android">
-  <img src="https://img.shields.io/badge/Lenguaje-Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Interfaz-Jetpack%20Compose-4285F4" alt="Jetpack Compose">
-  <img src="https://img.shields.io/badge/SDK%20Mínimo-26-35A9FF" alt="SDK mínimo">
-  <img src="https://img.shields.io/badge/Estado-En%20desarrollo-orange" alt="En desarrollo">
+  <img src="https://img.shields.io/badge/Platform-Android-1689E8?logo=android&logoColor=white" alt="Android">
+  <img src="https://img.shields.io/badge/Language-Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
+  <img src="https://img.shields.io/badge/UI-Jetpack%20Compose-4285F4" alt="Jetpack Compose">
+  <img src="https://img.shields.io/badge/Minimum%20SDK-26-35A9FF" alt="Minimum SDK">
+  <img src="https://img.shields.io/badge/Status-In%20Development-orange" alt="In Development">
 </p>
 
 <p align="center">
-  <a href="#acerca-de">Acerca de</a> |
-  <a href="#características">Características</a> |
-  <a href="#compatibilidad">Compatibilidad</a> |
-  <a href="#descargas">Descargas</a> |
-  <a href="#instalación">Instalación</a> |
-  <a href="#tecnologías">Tecnologías</a> |
-  <a href="#arquitectura">Arquitectura</a> |
-  <a href="#hoja-de-ruta">Hoja de ruta</a> |
-  <a href="#contribuciones">Contribuciones</a> |
-  <a href="#licencia">Licencia</a>
+  <a href="#about">About</a> |
+  <a href="#features">Features</a> |
+  <a href="#compatibility">Compatibility</a> |
+  <a href="#downloads">Downloads</a> |
+  <a href="#installation">Installation</a> |
+  <a href="#technologies">Technologies</a> |
+  <a href="#roadmap">Roadmap</a> |
+  <a href="#privacy--security">Privacy & Security</a> |
+  <a href="#contributions">Contributions</a> |
+  <a href="#license">License</a>
 </p>
 
 ---
 
-## Acerca de
+## About
 
-**NEXCODE** es un entorno de desarrollo integrado (IDE) móvil, creado para ofrecer una experiencia de programación profesional directamente desde dispositivos Android.
+**NEXCODE** is a mobile Integrated Development Environment (IDE) designed to provide a professional coding experience directly on Android devices.
 
-Inspirado en la organización y el flujo de trabajo de entornos de desarrollo modernos como Visual Studio Code, NEXCODE busca ofrecer una interfaz propia, una arquitectura modular y una experiencia adaptada a dispositivos móviles.
+Inspired by the organization and workflow of modern development environments such as Visual Studio Code, NEXCODE aims to deliver its own interface, a modular architecture, and an experience optimized for mobile devices.
 
-El objetivo del proyecto es transformar los teléfonos Android en entornos de desarrollo portátiles, donde los usuarios puedan administrar proyectos, editar código fuente y acceder a herramientas de programación.
+The goal of this project is to transform Android smartphones into portable development environments where users can manage projects, edit source code, and access programming tools.
 
-### Nuestra filosofía
+### Our Philosophy
 
-- Funcionamiento local como prioridad.
-- Sin publicidad.
-- Sin suscripciones obligatorias.
-- Sin cuentas obligatorias para la edición local.
-- Sin restricciones artificiales de funcionalidades.
-- Administración privada de archivos.
-- Arquitectura modular y fácil de mantener.
-- Experiencia profesional de programación móvil.
+- Local-first functionality.
+- No advertisements.
+- No mandatory subscriptions.
+- No mandatory accounts for local editing.
+- No artificial feature restrictions.
+- Private file management.
+- Modular and maintainable architecture.
+- Professional mobile coding experience.
 
-## Características
+## Features
 
-NEXCODE está organizado en cinco áreas principales de desarrollo.
+NEXCODE is organized into five main development areas.
 
-### ESPACIO DE TRABAJO
+### WORKSPACE
 
-- Crear y administrar proyectos.
-- Explorar archivos y directorios.
-- Crear archivos y carpetas.
-- Renombrar y eliminar documentos.
-- Copiar y mover archivos.
-- Abrir proyectos existentes.
-- Administrar documentos recientes.
+- Create and manage projects.
+- Explore files and directories.
+- Create files and folders.
+- Rename and delete documents.
+- Copy and move files.
+- Open existing projects.
+- Manage recent documents.
 
-### EDITOR DE CÓDIGO
+### CODE EDITOR
 
-- Resaltado de sintaxis.
-- Numeración de líneas.
-- Pestañas para múltiples documentos.
-- Selección y edición de código.
-- Deshacer y rehacer cambios.
-- Buscar y reemplazar texto.
-- Sangría automática.
-- Tamaño de fuente configurable.
-- Resaltado de línea actual.
-- Desplazamiento horizontal y vertical.
+- Syntax highlighting.
+- Line numbering.
+- Multiple document tabs.
+- Code selection and editing.
+- Undo and redo.
+- Find and replace.
+- Automatic indentation.
+- Configurable font size.
+- Current line highlighting.
+- Horizontal and vertical scrolling.
 
 ### TERMINAL
 
-- Consola integrada.
-- Entrada de comandos.
-- Historial de comandos.
-- Resultados de ejecución.
-- Mensajes de error.
-- Administración de sesiones.
+- Integrated command-line interface.
+- Command input.
+- Command history.
+- Execution output.
+- Error messages.
+- Session management.
 
-### EXTENSIONES
+### EXTENSIONS
 
-- Arquitectura modular de extensiones.
-- Compatibilidad con lenguajes.
-- Formateadores de código.
-- Herramientas de desarrollo.
-- Integraciones adicionales.
+- Modular extension architecture.
+- Language support.
+- Code formatters.
+- Development tools.
+- Additional integrations.
 
-### CONFIGURACIÓN
+### SETTINGS
 
-- Temas oscuro y claro.
-- Personalización de colores.
-- Preferencias del editor.
-- Configuración de fuentes.
-- Preferencias de guardado automático.
-- Configuración de almacenamiento.
-- Opciones de recuperación de sesiones.
+- Dark and light themes.
+- Color customization.
+- Editor preferences.
+- Font configuration.
+- Auto-save preferences.
+- Storage configuration.
+- Session recovery options.
 
-*Las funcionalidades se desarrollarán progresivamente. Su disponibilidad dependerá del avance de cada módulo.*
+*Features will be developed progressively. Availability depends on the implementation and verification of each module.*
 
-## Compatibilidad
+## Compatibility
 
-NEXCODE está diseñado para funcionar en teléfonos inteligentes con Android.
+NEXCODE is designed to run on Android smartphones.
 
-| Requisito | Especificación |
+| Requirement | Specification |
 |---|---|
-| Plataforma | Android |
-| Versión mínima | Android 8.0 Oreo |
-| SDK mínimo | API 26 |
-| Lenguaje | Kotlin |
-| Framework de interfaz | Jetpack Compose |
-| Nombre del paquete | com.nexcode.ide |
-| Tipo de aplicación | Android nativa |
+| Platform | Android |
+| Minimum Version | Android 8.0 Oreo |
+| Minimum SDK | API 26 |
+| Language | Kotlin |
+| UI Framework | Jetpack Compose |
+| Package Name | com.nexcode.ide |
+| Application Type | Native Android |
 
-### Requisitos recomendados
+### Recommended Requirements
 
-- Android 8.0 o superior.
-- Espacio disponible en el almacenamiento interno.
-- Memoria RAM suficiente para proyectos grandes.
-- Conexión a Internet para descargar herramientas o dependencias externas.
+- Android 8.0 or higher.
+- Available internal storage.
+- Sufficient RAM for larger projects.
+- Internet connection for downloading external tools or dependencies.
 
-La edición y administración de archivos locales están diseñadas para funcionar sin conexión a Internet.
+Local editing and file management are designed to work without an Internet connection.
 
-## Descargas
+## Downloads
 
-Puedes descargar NEXCODE desde la sección oficial de versiones de GitHub.
+You can download NEXCODE from the official GitHub Releases section.
 
 <p align="center">
   <a href="../../releases">
-    <img src="https://img.shields.io/badge/Descargar-NEXCODE%20APK-1689E8?style=for-the-badge&logo=android&logoColor=white" alt="Descargar NEXCODE">
+    <img src="https://img.shields.io/badge/Download-NEXCODE%20APK-1689E8?style=for-the-badge&logo=android&logoColor=white" alt="Download NEXCODE">
   </a>
 </p>
 
-Visita la sección de versiones para encontrar el APK disponible más reciente.
+Visit the Releases section to find the latest available APK.
 
-Cada versión incluirá su número correspondiente y el archivo de instalación.
+Each release will include its corresponding version number and installation file.
 
-## Instalación
+## Installation
 
-NEXCODE puede instalarse directamente en un teléfono Android. No necesitas Android Studio para instalar el APK.
+NEXCODE can be installed directly on an Android device. You do not need Android Studio to install the APK.
 
-### Paso 1 — Descargar
+### Step 1 — Download
 
-1. Ingresa a la sección oficial de <a href="../../releases">NEXCODE Releases</a>.
-2. Selecciona la versión más reciente disponible.
-3. Descarga el archivo con extensión `.apk`.
+1. Visit the official <a href="../../releases">NEXCODE Releases</a> page.
+2. Select the latest available version.
+3. Download the file with the `.apk` extension.
 
-### Paso 2 — Instalar
+### Step 2 — Install
 
-1. Abre la carpeta de Descargas de tu dispositivo Android.
-2. Busca el archivo APK de NEXCODE.
-3. Pulsa sobre el archivo.
-4. Si Android lo solicita, permite la instalación desde esa fuente.
-5. Confirma la instalación.
+1. Open the Downloads folder on your Android device.
+2. Find the NEXCODE APK file.
+3. Tap the file.
+4. If Android asks, allow installation from that source.
+5. Confirm the installation.
 
-### Paso 3 — Iniciar
+### Step 3 — Launch
 
-1. Busca el ícono de NEXCODE en tu dispositivo.
-2. Abre la aplicación.
-3. Explora el entorno de desarrollo.
-4. Comienza a crear y administrar tus proyectos.
+1. Find the NEXCODE icon on your device.
+2. Open the application.
+3. Explore the development environment.
+4. Start creating and managing your projects.
 
 <p align="center">
-  <b>¡Todo listo para programar!</b>
+  <b>Everything is ready for you to start coding!</b>
 </p>
 
-> Descarga NEXCODE únicamente desde su repositorio oficial de GitHub.
+> Download NEXCODE only from its official GitHub repository.
 
-## Tecnologías
+## Technologies
 
-| Tecnología | Utilidad |
+| Technology | Purpose |
 |---|---|
-| Kotlin | Lenguaje principal de programación |
-| Jetpack Compose | Construcción de la interfaz |
-| Android Studio | Entorno de desarrollo |
-| Gradle | Sistema de compilación |
-| DataStore | Almacenamiento de preferencias |
-| Coroutines | Ejecución de tareas asíncronas |
-| StateFlow | Administración reactiva del estado |
+| Kotlin | Main programming language |
+| Jetpack Compose | User interface development |
+| Android Studio | Development environment |
+| Gradle | Build system |
+| DataStore | Preference storage |
+| Coroutines | Asynchronous task execution |
+| StateFlow | Reactive state management |
 
-## Arquitectura
+## Roadmap
 
-NEXCODE utiliza una arquitectura modular pensada para facilitar su escalabilidad, mantenimiento y separación de responsabilidades.
+NEXCODE will be developed through eight progressive phases.
 
-```text
-NEXCODE/
-│
-├── app/
-│
-├── core/
-│   ├── core-ui/
-│   ├── core-storage/
-│   └── core-model/
-│
-├── feature/
-│   ├── feature-workspace/
-│   ├── feature-editor/
-│   ├── feature-terminal/
-│   ├── feature-extensions/
-│   └── feature-settings/
-│
-├── gradle/
-│
-├── .gitignore
-├── build.gradle.kts
-├── gradle.properties
-├── gradlew
-├── gradlew.bat
-└── settings.gradle.kts
-```
+- [x] GitHub repository creation.
+- [x] Initial project structure.
+- [ ] Phase 1 — Foundation.
+- [ ] Phase 2 — Workspace.
+- [ ] Phase 3 — Code Editor.
+- [ ] Phase 4 — Document Manager.
+- [ ] Phase 5 — Global Search.
+- [ ] Phase 6 — Terminal.
+- [ ] Phase 7 — Extensions.
+- [ ] Phase 8 — Testing, optimization, and APK distribution.
 
-### Descripción de los módulos
+The roadmap will be updated as development progresses and each feature is verified.
 
-- **APP:** punto de entrada y configuración de la aplicación.
-- **CORE-UI:** componentes compartidos de la interfaz.
-- **CORE-STORAGE:** operaciones de archivos y almacenamiento.
-- **CORE-MODEL:** modelos de datos compartidos.
-- **FEATURE-WORKSPACE:** explorador de proyectos.
-- **FEATURE-EDITOR:** motor de edición de código.
-- **FEATURE-TERMINAL:** consola integrada.
-- **FEATURE-EXTENSIONS:** administración de extensiones.
-- **FEATURE-SETTINGS:** preferencias de la aplicación.
+## Privacy & Security
 
-## Hoja de ruta
+NEXCODE considers privacy and security fundamental principles of the project.
 
-NEXCODE se desarrollará mediante ocho fases progresivas.
+- No unauthorized transmission of source code.
+- No mandatory accounts for local editing.
+- Respect for Android storage permissions.
+- Secure local document management.
+- No unnecessary collection of personal information.
+- No execution with elevated privileges.
 
-- [x] Creación del repositorio en GitHub.
-- [x] Creación de la estructura inicial del proyecto.
-- [ ] Fase 1 — Fundamentos.
-- [ ] Fase 2 — Espacio de trabajo.
-- [ ] Fase 3 — Editor de código.
-- [ ] Fase 4 — Administrador de documentos.
-- [ ] Fase 5 — Búsqueda global.
-- [ ] Fase 6 — Terminal.
-- [ ] Fase 7 — Extensiones.
-- [ ] Fase 8 — Pruebas, optimización y distribución del APK.
+## Contributions
 
-La hoja de ruta se actualizará conforme avance el desarrollo y se verifique la implementación de cada funcionalidad.
+NEXCODE is an independent project created with the goal of providing a professional programming environment for Android.
 
-## Privacidad y seguridad
+If you like this project and want to help it grow, you can support it in different ways:
 
-NEXCODE considera la privacidad y la seguridad como principios fundamentales del proyecto.
+- ⭐ **Star the repository:** Help more developers discover NEXCODE.
+- Share the project with friends and programming communities.
+- Report bugs and technical issues.
+- Suggest new features and improvements.
+- Contribute code and collaborate on development.
 
-- Sin transmisión no autorizada del código fuente.
-- Sin cuentas obligatorias para la edición local.
-- Respeto a los permisos de almacenamiento de Android.
-- Administración segura de documentos locales.
-- Sin recopilación innecesaria de información personal.
-- Sin ejecución con privilegios elevados.
-
-## Contribuciones
-
-NEXCODE es un proyecto independiente creado con el propósito de ofrecer un entorno profesional de programación para Android.
-
-Si te gusta este proyecto y quieres ayudar a que siga creciendo, puedes apoyarlo de diferentes maneras:
-
-- ⭐ **Dale una estrella al repositorio:** ayuda a que más desarrolladores conozcan NEXCODE.
-- Comparte el proyecto con amigos y comunidades de programación.
-- Reporta errores y problemas técnicos.
-- Propón nuevas funcionalidades y mejoras.
-- Contribuye con código y colabora en el desarrollo.
-
-Cada estrella, sugerencia y contribución hace la diferencia.
+Every star, suggestion, and contribution makes a difference.
 
 <p align="center">
-  <b>¿Te gusta NEXCODE? ¡Dale una ⭐ a este repositorio!</b>
+  <b>Enjoying NEXCODE? Please consider giving this repository a ⭐!</b>
   <br>
-  Tu apoyo impulsa el desarrollo continuo de este proyecto.
+  Your support helps drive the continued development of this project.
 </p>
 
-¡Gracias por formar parte de la comunidad NEXCODE!
+Thank you for being part of the NEXCODE community!
 
-## Licencia
+## License
 
-La licencia del proyecto se especificará cuando se haya definido la decisión correspondiente.
-
----
-
-<h2 align="center">⚡ NEXCODE</h2>
-
-<p align="center">
-  <b>Tu código. Tu entorno.</b>
-  <br>
-  Programa desde cualquier lugar. Construye sin límites.
-</p>
+The project's license will be specified once the appropriate licensing decision has been made.
