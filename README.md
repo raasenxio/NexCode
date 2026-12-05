@@ -4,6 +4,10 @@ NEXCODE
 Your code. Your environment.
 -->
 
+<p align="center">
+  <img src="./core/assets/logo.png" width="200" alt="NEXCODE Logo">
+</p>
+
 <h1 align="center">
   <br>
   <b>NEXCODE</b>
