@@ -1,0 +1,38 @@
+*.iml
+.gradle
+/local.properties
+/.idea/caches
+/.idea/libraries
+/.idea/modules.xml
+/.idea/workspace.xml
+/.idea/navEditor.xml
+/.idea/assetWizardSettings.xml
+.DS_Store
+/build
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Build folders in all modules
+**/build/
+
+# Kotlin generated files
+.kotlin/
+
+# Compiled files
+*.class
+*.apk
+*.aab
+
+# Android generated files
+.navigation/
+.cxx/
+.externalNativeBuild/
+
+# IDE temporary files
+.idea/shelf/
+.idea/usage.statistics.xml
+
+# Operating system files
+Thumbs.db
