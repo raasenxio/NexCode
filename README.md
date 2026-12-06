@@ -207,9 +207,9 @@ NEXCODE will be developed through eight progressive phases.
 
 - [x] GitHub repository creation.
 - [x] Initial project structure.
-- [ ] Phase 1 — Foundation.
-- [ ] Phase 2 — Workspace.
-- [ ] Phase 3 — Code Editor.
+- [x] Phase 1 — Foundation.
+- [x] Phase 2 — Workspace.
+- [x] Phase 3 — Code Editor.
 - [ ] Phase 4 — Document Manager.
 - [ ] Phase 5 — Global Search.
 - [ ] Phase 6 — Terminal.
