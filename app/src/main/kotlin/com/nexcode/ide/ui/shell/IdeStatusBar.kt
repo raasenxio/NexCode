@@ -17,6 +17,7 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
+import com.nexcode.ide.core.model.IdeSection
 import com.nexcode.ide.core.ui.components.NexcodeHorizontalDivider
 import com.nexcode.ide.core.ui.theme.NexcodeTheme
 
@@ -26,6 +27,7 @@ fun IdeStatusBar(
     onToggleBottomPanel: () -> Unit,
     onDismissStatusMessage: () -> Unit,
     modifier: Modifier = Modifier,
+    terminalStatus: @Composable (() -> Unit)? = null,
 ) {
     val colors = NexcodeTheme.colors
     Column(
@@ -76,24 +78,30 @@ fun IdeStatusBar(
                     style = MaterialTheme.typography.labelSmall,
                     color = colors.blueLuminous,
                 )
-                Spacer(modifier = Modifier.width(10.dp))
-                Text(
-                    text = if (state.isBottomPanelOpen) "PANEL: ON" else "PANEL: OFF",
-                    style = MaterialTheme.typography.labelSmall,
-                    color = if (state.isBottomPanelOpen) colors.blueSoft else colors.textSecondary,
-                    modifier = Modifier.clickable { onToggleBottomPanel() },
-                )
+                if (state.activeSection != IdeSection.TERMINAL) {
+                    Spacer(modifier = Modifier.width(10.dp))
+                    Text(
+                        text = if (state.isBottomPanelOpen) "PANEL: ON" else "PANEL: OFF",
+                        style = MaterialTheme.typography.labelSmall,
+                        color = if (state.isBottomPanelOpen) colors.blueSoft else colors.textSecondary,
+                        modifier = Modifier.clickable { onToggleBottomPanel() },
+                    )
+                }
             }
 
-            Text(
-                text = state.activeDocument.fileName
-                    ?.let { "$it • Ln ${state.activeDocument.line}, Col ${state.activeDocument.column}" }
-                    ?: "UTF-8 • Ready",
-                style = MaterialTheme.typography.labelSmall,
-                color = colors.textSecondary,
-                maxLines = 1,
-                overflow = TextOverflow.Ellipsis,
-            )
+            if (state.activeSection == IdeSection.TERMINAL) {
+                terminalStatus?.invoke()
+            } else {
+                Text(
+                    text = state.activeDocument.fileName
+                        ?.let { "$it • Ln ${state.activeDocument.line}, Col ${state.activeDocument.column}" }
+                        ?: "UTF-8 • Ready",
+                    style = MaterialTheme.typography.labelSmall,
+                    color = colors.textSecondary,
+                    maxLines = 1,
+                    overflow = TextOverflow.Ellipsis,
+                )
+            }
         }
     }
 }

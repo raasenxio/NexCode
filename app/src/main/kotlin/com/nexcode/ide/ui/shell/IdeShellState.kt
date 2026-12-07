@@ -16,7 +16,7 @@ enum class MenuCategory(val title: String) {
 }
 
 data class IdeShellState(
-    val activeSection: IdeSection = IdeSection.EDITOR,
+    val activeSection: IdeSection = IdeSection.WORKSPACE,
     val isDarkTheme: Boolean = true,
     val isSideExplorerOpen: Boolean = true,
     val isBottomPanelOpen: Boolean = false,
@@ -24,4 +24,5 @@ data class IdeShellState(
     val projectSummary: IdeProjectSummary = IdeProjectSummary(),
     val activeDocument: ActiveDocumentSummary = ActiveDocumentSummary(),
     val statusMessage: String? = null,
+    val isBottomPanelMaximized: Boolean = false,
 )

@@ -39,6 +39,7 @@ import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import com.nexcode.ide.core.common.AppMetadata
+import com.nexcode.ide.core.model.IdeSection
 import com.nexcode.ide.core.ui.components.NexcodeHorizontalDivider
 import com.nexcode.ide.core.ui.components.NexcodeLogo
 import com.nexcode.ide.core.ui.theme.NexcodeTheme
@@ -111,12 +112,14 @@ fun IdeTopBar(
                 enabled = state.activeDocument.canRedo,
                 onClick = onRedo,
             )
-            ToolbarActionIcon(
-                icon = Icons.Outlined.Search,
-                contentDescription = "Search",
-                enabled = true,
-                onClick = onSearch,
-            )
+            if (state.activeSection != IdeSection.EDITOR) {
+                ToolbarActionIcon(
+                    icon = Icons.Outlined.Search,
+                    contentDescription = "Search",
+                    enabled = true,
+                    onClick = onSearch,
+                )
+            }
 
             Box {
                 IconButton(
@@ -171,14 +174,20 @@ fun IdeTopBar(
                                 "Save As",
                                 "Save All",
                                 "Close File",
+                                "Close Folder",
                             )
                             fileItems.forEach { label ->
+                                val enabled = when (label) {
+                                    "Close Folder" -> state.projectSummary.isOpen
+                                    else -> true
+                                }
                                 DropdownMenuItem(
+                                    enabled = enabled,
                                     text = {
                                         Text(
                                             text = label,
                                             style = MaterialTheme.typography.bodyMedium,
-                                            color = colors.textPrimary,
+                                            color = if (enabled) colors.textPrimary else colors.muted.copy(alpha = 0.5f),
                                         )
                                     },
                                     onClick = {
@@ -220,7 +229,7 @@ fun IdeTopBar(
                         MenuCategory.VIEW -> {
                             val viewItems = listOf(
                                 "Explorer" to onViewExplorer,
-                                "Search" to onViewSearch,
+                                "Search in Workspace" to onViewSearch,
                                 "Terminal" to onViewTerminal,
                                 "Problems" to onViewProblems,
                                 "Settings" to onViewSettings,

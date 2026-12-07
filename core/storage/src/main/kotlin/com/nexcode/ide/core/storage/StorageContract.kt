@@ -1,9 +1,10 @@
 package com.nexcode.ide.core.storage
 
 /**
- * Storage Access Framework (SAF) & local sandbox storage contracts.
- * Phase 2 implements the full SAF DocumentFile tree, persisted URI permissions,
- * and atomic document read/write operations.
+ * Local storage & All Files Access contracts.
+ * Phase 2 manages device storage via MANAGE_EXTERNAL_STORAGE (API 30+) / legacy
+ * external storage permissions (API 26-29) and direct java.io.File operations,
+ * with a private app sandbox fallback when general access is not granted.
  */
 interface StorageAccessState {
     val hasPersistedTreePermission: Boolean

@@ -24,6 +24,7 @@ android {
 }
 
 dependencies {
+    implementation("com.google.re2j:re2j:1.8")
     implementation(project(":core:model"))
     implementation(project(":core:common"))
     implementation(project(":core:storage"))
@@ -36,4 +37,7 @@ dependencies {
     implementation(libs.androidx.lifecycle.viewmodel.compose)
     implementation(libs.androidx.lifecycle.runtime.compose)
     implementation(libs.kotlinx.coroutines.android)
+
+    testImplementation(libs.junit)
+    testImplementation(libs.kotlinx.coroutines.test)
 }

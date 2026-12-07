@@ -19,6 +19,15 @@ dependencyResolutionManagement {
     repositories {
         google()
         mavenCentral()
+        exclusiveContent {
+            forRepository {
+                maven("https://jitpack.io")
+            }
+            filter {
+                includeModule("com.github.termux.termux-app", "terminal-emulator")
+                includeModule("com.github.termux.termux-app", "terminal-view")
+            }
+        }
     }
 }
 

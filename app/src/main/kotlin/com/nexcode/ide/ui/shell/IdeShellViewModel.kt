@@ -1,6 +1,8 @@
 package com.nexcode.ide.ui.shell
 
 import androidx.lifecycle.ViewModel
+import com.nexcode.ide.core.model.ActiveDocumentSummary
+import com.nexcode.ide.core.model.IdeProjectSummary
 import com.nexcode.ide.core.model.IdeSection
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.StateFlow
@@ -20,6 +22,14 @@ class IdeShellViewModel : ViewModel() {
         }
     }
 
+    fun updateProjectSummary(summary: IdeProjectSummary) {
+        _uiState.update { it.copy(projectSummary = summary) }
+    }
+
+    fun updateActiveDocument(summary: ActiveDocumentSummary) {
+        _uiState.update { it.copy(activeDocument = summary) }
+    }
+
     fun setDarkTheme(enabled: Boolean) {
         _uiState.update { it.copy(isDarkTheme = enabled) }
     }
@@ -37,8 +47,15 @@ class IdeShellViewModel : ViewModel() {
             }
             state.copy(
                 isBottomPanelOpen = shouldOpen,
+                isBottomPanelMaximized = shouldOpen && state.isBottomPanelMaximized,
                 activeBottomPanelTab = tab,
             )
+        }
+    }
+
+    fun setBottomPanelMaximized(maximized: Boolean) {
+        _uiState.update { state ->
+            state.copy(isBottomPanelMaximized = state.isBottomPanelOpen && maximized)
         }
     }
 
@@ -61,14 +78,6 @@ class IdeShellViewModel : ViewModel() {
         }
     }
 
-    fun onViewSearch() {
-        _uiState.update {
-            it.copy(
-                statusMessage = "Global Search activates in Phase 5 once Workspace files are indexed.",
-            )
-        }
-    }
-
     fun onViewTerminal() {
         _uiState.update {
             it.copy(
@@ -83,6 +92,7 @@ class IdeShellViewModel : ViewModel() {
             it.copy(
                 isBottomPanelOpen = true,
                 activeBottomPanelTab = BottomPanelTab.PROBLEMS,
+                activeSection = if (it.activeSection == IdeSection.TERMINAL) IdeSection.EDITOR else it.activeSection,
                 statusMessage = null,
             )
         }
@@ -97,24 +107,22 @@ class IdeShellViewModel : ViewModel() {
         }
     }
 
+    fun showStatusMessage(message: String) {
+        _uiState.update { it.copy(statusMessage = message) }
+    }
+
     fun onFileCommand(commandLabel: String) {
-        _uiState.update { state ->
-            when (commandLabel) {
-                "Open Folder", "Open File", "New File" -> state.copy(
-                    activeSection = IdeSection.WORKSPACE,
-                    statusMessage = "$commandLabel connects to SAF & Document Manager in Phases 2–4.",
-                )
-                else -> state.copy(
-                    statusMessage = "$commandLabel requires an open document (Phases 3–4).",
-                )
-            }
+        _uiState.update {
+            it.copy(
+                statusMessage = "$commandLabel will be expanded in Phase 4 (Document Manager).",
+            )
         }
     }
 
     fun onEditCommand(commandLabel: String) {
         _uiState.update {
             it.copy(
-                statusMessage = "$commandLabel requires an active document in Code Editor (Phase 3).",
+                statusMessage = "$commandLabel will connect to the Phase 3 Code Editor engine.",
             )
         }
     }

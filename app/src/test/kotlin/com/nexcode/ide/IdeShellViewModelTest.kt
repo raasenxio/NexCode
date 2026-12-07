@@ -12,10 +12,10 @@ import org.junit.Test
 class IdeShellViewModelTest {
 
     @Test
-    fun `initial state opens editor with dark NEXCODE Blue theme`() {
+    fun `initial state opens Workspace with dark NEXCODE Blue theme`() {
         val vm = IdeShellViewModel()
         val state = vm.uiState.value
-        assertEquals(IdeSection.EDITOR, state.activeSection)
+        assertEquals(IdeSection.WORKSPACE, state.activeSection)
         assertTrue(state.isDarkTheme)
         assertFalse(state.isBottomPanelOpen)
     }
@@ -24,6 +24,7 @@ class IdeShellViewModelTest {
     fun `view navigation switches sections and toggles bottom panel`() {
         val vm = IdeShellViewModel()
 
+        vm.selectSection(IdeSection.EDITOR)
         vm.onViewExplorer()
         assertEquals(IdeSection.WORKSPACE, vm.uiState.value.activeSection)
 

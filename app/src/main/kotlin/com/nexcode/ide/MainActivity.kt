@@ -13,7 +13,7 @@ import androidx.lifecycle.compose.collectAsStateWithLifecycle
 import androidx.lifecycle.viewmodel.compose.viewModel
 import com.nexcode.ide.core.ui.theme.NexcodeTheme
 import com.nexcode.ide.ui.shell.IdeShellViewModel
-import com.nexcode.ide.ui.shell.NexcodeIdeApp
+import com.nexcode.ide.ui.startup.NexcodeEntry
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -43,7 +43,7 @@ class MainActivity : ComponentActivity() {
             }
 
             NexcodeTheme(darkTheme = shellState.isDarkTheme) {
-                NexcodeIdeApp(viewModel = shellViewModel)
+                NexcodeEntry(shellViewModel = shellViewModel)
             }
         }
     }

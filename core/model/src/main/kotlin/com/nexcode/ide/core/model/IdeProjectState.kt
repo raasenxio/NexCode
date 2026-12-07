@@ -16,6 +16,7 @@ data class ActiveDocumentSummary(
     val fileName: String? = null,
     val language: SupportedLanguage = SupportedLanguage.PLAIN_TEXT,
     val isModified: Boolean = false,
+    val isRecovered: Boolean = false,
     val line: Int = 1,
     val column: Int = 1,
     val canUndo: Boolean = false,
